@@ -1,0 +1,28 @@
+import java.util.*;
+public class reverse {
+    public static String reverseString(String str){
+        Stack<Character> s = new Stack<>();
+
+        // push each char of string onto stack
+        int idx = 0;
+        while(idx < str.length()){
+            s.push(str.charAt(idx));
+            idx++;
+        }
+
+        // ek nyi string banayenge jiske ander apna result store karunga
+        StringBuilder result = new StringBuilder("");
+        while(!s.isEmpty()){
+            char curr = s.pop();
+            result.append(curr);
+        }
+        return result.toString();
+
+    }
+    public static void main(String args[]){
+        String str = "abcd";
+        String result = reverseString(str);
+        System.out.println(result);
+
+    }
+}
